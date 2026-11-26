@@ -1,10 +1,250 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Home Page</title>
-    </head>
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <script src="jquery-1.11.3.min.js" defer></script>  //Downloaded from https://code.jquery.com/jquery-1.11.3.min.js, ensures stability and compatibility with older browsers.
+    <script src="script.js" defer></script>
+    <title>Home | Nathan Woydziak</title>
+  </head>
 
-    <body>
-        <h1>Hello World!</h1>
-    </body>
+  <body>
+    <header>
+      <nav>
+        <ul class="nav-header">
+          <li class="selected">Home</li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li>
+            <button id="toggle_theme" aria-label="Toggle dark and light mode.">
+              Dark Mode
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <svg class="title_divider" width="100%" height="6" aria-hidden="true">
+        <line
+          x1="0"
+          y1="3"
+          x2="100%"
+          y2="3"
+          stroke="#0056ba"
+          stroke-width="2px"
+        >
+          <animate
+            attributeName="x1"
+            values="50%;0%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+          <animate
+            attributeName="x2"
+            values="50%;100%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+        </line>
+      </svg>
+      <h1>My Portfolio</h1>
+      <svg class="title_divider" width="100%" height="6" aria-hidden="true">
+        <line
+          x1="0"
+          y1="3"
+          x2="100%"
+          y2="3"
+          stroke="#0056ba"
+          stroke-width="2px"
+        >
+          <animate
+            attributeName="x1"
+            values="50%;0%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+          <animate
+            attributeName="x2"
+            values="50%;100%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+        </line>
+      </svg>
+      <p class="subtitle">Where a lifetime of curiosity has led me!</p>
+    </header>
+    <main>
+      <section id="welcome">
+        <p>Welcome to my website. I hope you find what you are looking for.</p>
+        <p>
+          Please explore my resume and hobbies to learn more about me. You will
+          find links to my contact information and social media accounts on the
+          resume page.
+        </p>
+      </section>
+      <section id="dashboard">
+        <div class="split_box">
+          <a href="resume.html">
+            <img
+              src="images/file-solid.svg"
+              alt="Resume icon"
+              class="icon large"
+            />
+            <p>Professional Resume</p>
+          </a>
+          <p>Explore my education, career history, and qualifications.</p>
+          <div class="container_within">
+            <div class="split_box">
+              <a href="resume.html#education">
+                <img
+                  src="images/user-graduate-solid-full.svg"
+                  alt="Education Icon"
+                  class="icon small"
+                />
+                <p>Education</p>
+              </a>
+            </div>
+            <div class="split_box">
+              <a href="resume.html#experience">
+                <img
+                  src="images/laptop-code-solid-full.svg"
+                  alt="Experience Icon"
+                  class="icon small"
+                />
+                <p>Experience</p>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="split_box">
+          <a href="hobbies.html">
+            <img
+              src="images/chess-solid-full.svg"
+              alt="Hobbies Icon"
+              class="icon large"
+            />
+            <p>Personal Hobbies</p>
+          </a>
+          <p>Take a look at my personal projects, interests, and endeavors.</p>
+          <div class="container_within">
+            <div class="split_box">
+              <a href="hobbies.html#woodworking">
+                <img
+                  src="images/tree-solid-full.svg"
+                  alt="Woodworking Icon"
+                  class="icon small"
+                />
+                <p>Woodworking</p>
+              </a>
+            </div>
+            <div class="split_box">
+              <a href="hobbies.html#motorcycles">
+                <img
+                  src="images/motorcycle-solid.svg"
+                  alt="Motorcycles Icon"
+                  class="icon small"
+                />
+                <p>Motorcycles</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="conclusion" class="my-4">
+        <p>
+          Please reach out if you have further questions, I would be happy to
+          help answer those if I can.
+        </p>
+        <p>Submit your name and email below!</p>
+        <!--action="http://echo.cs.ksu.edu"--><!--method="post"-->
+        <form
+          class="row g-3 justify-content-center align-items-end mx-auto text-start"
+          style="max-width: 600px"
+          id="contact_form"
+        >
+          <div class="col-12 col-md-5">
+            <label for="user_name" class="form-label mb-1">
+              Name:
+              <input
+                type="text"
+                class="form-control"
+                name="name"
+                id="user_name"
+                required
+              />
+            </label>
+          </div>
+          <div class="col-12 col-md-5">
+            <label for="user_email" class="form-label mb-1">
+              Email:
+              <input
+                type="email"
+                class="form-control"
+                name="email"
+                id="user_email"
+                required
+              />
+            </label>
+          </div>
+          <div class="col-12 col-md-2 d-grid">
+            <button
+              type="submit"
+              class="btn btn-primary"
+              id="submit_info"
+              aria-label="Submit name and email."
+            >
+              Submit
+            </button>
+          </div>
+        </form>
+        <p id="message"></p>
+      </section>
+    </main>
+    <footer>
+      <svg class="section_divider" width="100%" height="24" aria-hidden="true">
+        <line
+          x1="0"
+          y1="12"
+          x2="46%"
+          y2="12"
+          stroke="#0056ba"
+          stroke-width="2"
+        />
+        <circle cx="48%" cy="12" r="4" fill="#00b4d8" />
+        <circle cx="50%" cy="12" r="6" fill="#0056ba">
+          <animate
+            attributeName="r"
+            values="1;6;8;6"
+            dur="2s"
+            repeatCount="1"
+          />
+        </circle>
+        <circle cx="52%" cy="12" r="4" fill="#00b4d8" />
+        <line
+          x1="54%"
+          y1="12"
+          x2="100%"
+          y2="12"
+          stroke="#0056ba"
+          stroke-width="2"
+        />
+      </svg>
+      <nav>
+        <ul class="nav-footer">
+          <li class="selected">Home</li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+        </ul>
+      </nav>
+      <div class="bottom_info small-font">
+        <p id="copyright"></p>
+        <p>Icons Credit: <a href="https://fontawesome.com">Font Awesome</a></p>
+      </div>
+    </footer>
+  </body>
 </html>

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <script src="jquery-1.11.3.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <title>Hobbies | Nathan Woydziak</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul class="nav-header">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li class="selected">Hobbies</li>
+          <li>
+            <button id="toggle_theme" aria-label="Toggle dark and light mode.">
+              Dark Mode
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <svg class="title_divider" width="100%" height="6" aria-hidden="true">
+        <line
+          x1="0"
+          y1="3"
+          x2="100%"
+          y2="3"
+          stroke="#0056ba"
+          stroke-width="2px"
+        >
+          <animate
+            attributeName="x1"
+            values="50%;0%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+          <animate
+            attributeName="x2"
+            values="50%;100%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+        </line>
+      </svg>
+      <h1>Personal Hobbies</h1>
+      <svg class="title_divider" width="100%" height="6" aria-hidden="true">
+        <line
+          x1="0"
+          y1="3"
+          x2="100%"
+          y2="3"
+          stroke="#0056ba"
+          stroke-width="2px"
+        >
+          <animate
+            attributeName="x1"
+            values="50%;0%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+          <animate
+            attributeName="x2"
+            values="50%;100%"
+            dur="1.5s"
+            repeatCount="1"
+          />
+        </line>
+      </svg>
+    </header>
+    <main>
+      <section id="woodworking">
+        <h2>Woodworking</h2>
+        <p>
+          Our family has enjoyed woodworking projects for years. I grew up
+          building with my dad and passed this along to my kids.
+        </p>
+        <p>Various wood projects include:</p>
+        <div class="container">
+          <h3>Desks</h3>
+          <div class="gallery">
+            <figure class="picture_box">
+              <img src="images/DeskWife1.jpg" alt="My wife's desk." />
+              <figcaption>The wife's desk.</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img src="images/DeskDaughter1.jpg" alt="My daughter's desk." />
+              <figcaption>The daughter's desk.</figcaption>
+            </figure>
+          </div>
+          <h3>Nicknack Holder</h3>
+          <div class="gallery">
+            <figure class="picture_box">
+              <img src="images/NicknackHolder2.jpg" alt="Hold nicknacks." />
+              <figcaption>Holds nicknacks.</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img src="images/NicknackHolder1.jpg" alt="Holds nicknacks." />
+              <figcaption>Stacked 3 holders vertically.</figcaption>
+            </figure>
+          </div>
+          <h3>Basketball Rack</h3>
+          <div class="gallery">
+            <figure class="picture_box">
+              <img
+                src="images/BasketballRack1.jpg"
+                alt="Basketball rack that my son built."
+              />
+              <figcaption>Son & father-in-law built.</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img
+                src="images/BasketballRack2.jpeg"
+                alt="Basketball rack that my son built"
+              />
+              <figcaption>Milled from raw lumber.</figcaption>
+            </figure>
+          </div>
+          <h3>Bathroom Vanity</h3>
+          <div class="gallery">
+            <figure class="picture_box">
+              <img
+                src="images/BathRoomVanity1.jpg"
+                alt="A bathroom vanity I built."
+              />
+              <figcaption>
+                A rustic vanity, the barnwood was my Grandpa's.
+              </figcaption>
+            </figure>
+          </div>
+          <h3>Bluetooth Speaker</h3>
+          <div class="gallery">
+            <figure class="picture_box">
+              <img
+                src="images/BluetoothSpeaker.jpg"
+                alt="A bluetooth speaker we built from reclaimed TV speakers."
+              />
+              <figcaption>
+                A bluetooth speaker built from reclaimed TV speakers.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <section id="cal_345">
+          <h3>345 Woodworking Square Calculator</h3>
+          <p>
+            This calculator uses the 345 rule to determine the length of a
+            right-angle triangle. Often used in construction as a quick way to
+            ensure a corner is square.
+          </p>
+          <label for="side3">Side 3 Length (Shortest):</label>
+          <input
+            type="number"
+            id="side3"
+            name="side3"
+            min="0"
+            step="any"
+            inputmode="decimal"
+            required
+          />
+          <div id="results_345" aria-live="polite" role="status"></div>
+          <button type="button" id="toggle_triangle">Show 345 Triangle</button>
+          <div id="triangle_container"></div>
+        </section>
+      </section>
+      <section id="motorcycles">
+        <h2>Motorcycles</h2>
+        <p>
+          My family and I also enjoy riding motorcycles. We have a few and love
+          to take them out on cool evenings.
+        </p>
+        <div class="container">
+          <div class="gallery">
+            <figure class="picture_box">
+              <img
+                src="images/2017HarleyBreakout.jpg"
+                alt="2017 Harley Breakout."
+              />
+              <figcaption>2017 Harley Pro-Street Breakout</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img
+                src="images/2006HarleySportster.jpg"
+                alt="2006 Harley Sportster."
+              />
+              <figcaption>2006 Harley Sportster</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img
+                src="images/2022HondaCRF250RX.jpg"
+                alt="2022 Honda CRF250RX."
+              />
+              <figcaption>2022 Honda CRF250RX</figcaption>
+            </figure>
+            <figure class="picture_box">
+              <img
+                src="images/FamilyRide.jpg"
+                alt="Family riding motorcycles."
+              />
+              <figcaption class="emphasis">
+                Sometimes we even get the extended family to join us!
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <svg class="section_divider" width="100%" height="24" aria-hidden="true">
+        <line
+          x1="0"
+          y1="12"
+          x2="46%"
+          y2="12"
+          stroke="#0056ba"
+          stroke-width="2px"
+        />
+        <circle cx="48%" cy="12" r="4" fill="#00b4d8" />
+        <circle cx="50%" cy="12" r="6" fill="#0056ba">
+          <animate
+            attributeName="r"
+            values="1;6;8;6"
+            dur="2s"
+            repeatCount="1"
+          />
+        </circle>
+        <circle cx="52%" cy="12" r="4" fill="#00b4d8" />
+        <line
+          x1="54%"
+          y1="12"
+          x2="100%"
+          y2="12"
+          stroke="#0056ba"
+          stroke-width="2px"
+        />
+      </svg>
+      <nav>
+        <ul class="nav-footer">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li class="selected">Hobbies</li>
+        </ul>
+      </nav>
+      <div class="bottom_info small-font">
+        <p id="copyright"></p>
+        <p>Icons Credit: <a href="https://fontawesome.com">Font Awesome</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
