@@ -123,7 +123,8 @@ document.addEventListener("DOMContentLoaded", function () {
       }
       //reset the triangle using js
       document.getElementById("triangle_container").innerHTML = "";
-      document.getElementById("toggle_triangle").textContent = "Show 345 Triangle";
+      document.getElementById("toggle_triangle").textContent =
+        "Show 345 Triangle";
     });
 
     // Toggle triangle button functionality with jQuery

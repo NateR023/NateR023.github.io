@@ -21,17 +21,38 @@ footer {
   box-sizing: border-box;
 }
 
+body,
+header,
+main,
+footer,
+#toggle_theme,
+.subtitle,
+#dashboard > .split_box,
+.picture_box,
+#cal_345,
+#certifications > table > tbody tr:nth-child(odd),
+a {
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
+}
+
 h1 {
   text-transform: uppercase;
   text-align: center;
   margin: 0.5rem auto;
-  /*border-top: 2px solid #0056ba;*/
-  /*border-bottom: 2px solid #0056ba;*/
 }
 
 h2 {
   border-top: 1px solid #0056ba;
   text-decoration: underline;
+}
+
+.clean_h2 {
+  border-top: none;
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: normal;
 }
 
 nav ul {
@@ -99,7 +120,9 @@ nav a {
   text-align: center;
 }
 
-#welcome, #message, #conclusion{
+#welcome,
+#message,
+#conclusion {
   text-align: center;
 }
 
@@ -187,11 +210,21 @@ ul li::marker {
   background-color: #d9dcdf;
   border: 1px solid #212529;
   box-shadow: 2px 4px 6px rgba(21, 25, 29, 1);
-  /* margin: 2rem 0rem;*/
   max-width: 400px;
 }
 
+.container_within {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 1.5rem;
+}
+
 .container_within > .split_box {
+  flex: 1 1 120px;
+  padding: 1.5rem 0.75rem;
+  background-color: #00b4d8;
+  color: #212529;
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease,
@@ -200,9 +233,9 @@ ul li::marker {
 }
 
 .container_within > .split_box a {
+  display: block;
   text-decoration: none;
   color: inherit;
-  transition: color 0.3s ease;
 }
 
 .container_within > .split_box .icon {
@@ -218,19 +251,6 @@ ul li::marker {
 
 .container_within > .split_box:hover .icon {
   transform: scale(1.05);
-}
-
-.container_within {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  justify-content: space-evenly;
-  gap: 2rem;
-}
-
-.container_within > .split_box {
-  flex: 1;
-  background-color: #00b4d8;
 }
 
 .picture_box {
@@ -261,7 +281,7 @@ ul li::marker {
   background-color: #767676;
   padding: 1rem;
   font-weight: bold;
-  color:#f8f9fa
+  color: #f8f9fa;
 }
 
 .gallery {
@@ -301,87 +321,55 @@ body.dark main,
 body.dark footer {
   color: #f8f9fa;
   background-color: #212529;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark #toggle_theme {
   background-color: #767676;
   color: #f8f9fa;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark .subtitle {
   color: #f8f9fa;
   background-color: #676e77;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark #dashboard > .split_box {
   color: #f8f9fa;
   background-color: #676e77;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
-body.dark .picture_box, body.dark #cal_345{
+body.dark .picture_box,
+body.dark #cal_345 {
   color: #f8f9fa;
   background-color: #676e77;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark #certifications > table > tbody tr:nth-child(odd) {
   color: #f8f9fa;
   background-color: #676e77;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark .container_within > .split_box_link .split_box {
   background-color: #00b4d8;
   color: #212529;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark .container_within > .split_box_link:hover .split_box {
   background-color: #0cd0f8;
   border-color: #0056ba;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark a {
   color: #00b4d8;
   text-decoration: none;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark .nav-header a {
   color: #f8f9fa;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 body.dark .nav-footer a {
   color: #f8f9fa;
-  transition:
-    color 0.3s ease,
-    background-color 0.3s ease;
 }
 
 input[type="email"]:user-invalid {
@@ -417,7 +405,7 @@ input[type="email"]:user-invalid {
   }
 
   .container_within > .split_box {
-    flex:none;
+    flex: none;
     width: 100%;
     max-width: 400px;
   }
